@@ -1,0 +1,16 @@
+{
+  "name": "eryu-price-card",
+  "version": "1.0.0",
+  "description": "耳域养生会所价目卡 - 全栈多设备同步",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "cors": "^2.8.5"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
